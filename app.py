@@ -2,7 +2,7 @@ from flask import Flask , render_template,request,redirect,url_for,jsonify
 import sqlite3
 from datetime import datetime
 
-
+# my first project
 
 # creating the database
 app = Flask(__name__)
